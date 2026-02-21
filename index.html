@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hurufku Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h2>Hurufku</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Produk</a>
+        <a href="#">Kontak</a>
+    </nav>
+    <button id="btn-keranjang">🛒</button>
+</header>
+
+<div class="keranjang" id="keranjang">
+   <div class="keranjang-header">
+      <h3>Keranjang</h3>
+      <span id="tutup-keranjang">✖</span>
+   </div>
+
+   <ul id="list-keranjang"></ul>
+
+   <p>Subtotal: Rp <span id="subtotal">0</span></p>
+   <p>Diskon: Rp <span id="diskon">0</span></p>
+   <p><strong>Total Bayar: Rp <span id="total-harga">0</span></strong></p>
+
+   <button id="checkout">Checkout</button>
+</div>
+
+<section class="produk">
+   <h2>Produk Terbaru</h2>
+   <div class="container">
+      <div class="card">
+         <img src="Pj.jpg">
+         <h3>Huruf Resin A</h3>
+         <p>Rp20.000</p>
+         <button class="btn beli" data-produk="Huruf Resin A" data-harga="20000">Beli</button>
+      </div>
+      <div class="card">
+         <img src="Pj.jpg">
+         <h3>Huruf Resin B</h3>
+         <p>Rp20.000</p>
+         <button class="btn beli" data-produk="Huruf Resin B" data-harga="20000">Beli</button>
+      </div>
+      <div class="card">
+         <img src="Pj.jpg">
+         <h3>Huruf Resin C</h3>
+         <p>Rp20.000</p>
+         <button class="btn beli" data-produk="Huruf Resin C" data-harga="20000">Beli</button>
+      </div>
+      <div class="card">
+         <img src="Pj.jpg">
+         <h3>Huruf D</h3>
+         <p>Rp25.000</p>
+         <button class="btn beli" data-produk="Huruf Resin D" data-harga="25000">Beli</button>
+      </div>
+   </div>
+</section>
+
+<footer>
+   <p>© 2026 Hurufku Store | All Rights Reserved</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="keranjang.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
